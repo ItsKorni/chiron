@@ -6,7 +6,7 @@ import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Standard-URL zur Pack-Übersicht deiner Website (index.json).
-const defaultIndexUrl = 'https://itskorni.github.io/packs/index.json';
+const defaultIndexUrl = 'https://itskorni.github.io/chiron/packs/index.json';
 
 // ---------- Modelle ----------
 class Word {
