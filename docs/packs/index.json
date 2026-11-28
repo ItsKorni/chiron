@@ -1,0 +1,6 @@
+{
+  "packs": [
+    {"name": "Berufe", "url": "https://itskorni.github.io/chiron/packs/.json", "count": 26},
+    {"name": "Schule", "url": "https://itskorni.github.io/chiron/packs/schule.json", "count": 26}
+  ]
+}
