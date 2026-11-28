@@ -1,0 +1,32 @@
+{
+  "id": "berufe",
+  "name": "Berufe",
+  "words": [
+    {"es": "el médico / la médica", "de": "der Arzt / die Ärztin"},
+    {"es": "el enfermero / la enfermera", "de": "der Krankenpfleger / die Krankenschwester"},
+    {"es": "el abogado / la abogada", "de": "der Anwalt / die Anwältin"},
+    {"es": "el ingeniero / la ingeniera", "de": "der Ingenieur / die Ingenieurin"},
+    {"es": "el programador / la programadora", "de": "der Programmierer / die Programmiererin"},
+    {"es": "el policía / la policía", "de": "der Polizist / die Polizistin"},
+    {"es": "el bombero / la bombera", "de": "der Feuerwehrmann / die Feuerwehrfrau"},
+    {"es": "el cocinero / la cocinera", "de": "der Koch / die Köchin"},
+    {"es": "el camarero / la camarera", "de": "der Kellner / die Kellnerin"},
+    {"es": "el vendedor / la vendedora", "de": "der Verkäufer / die Verkäuferin"},
+    {"es": "el arquitecto / la arquitecta", "de": "der Architekt / die Architektin"},
+    {"es": "el periodista / la periodista", "de": "der Journalist / die Journalistin"},
+    {"es": "el mecánico / la mecánica", "de": "der Mechaniker / die Mechanikerin"},
+    {"es": "el peluquero / la peluquera", "de": "der Friseur / die Friseurin"},
+    {"es": "el panadero / la panadera", "de": "der Bäcker / die Bäckerin"},
+    {"es": "el conductor / la conductora", "de": "der Fahrer / die Fahrerin"},
+    {"es": "el científico / la científica", "de": "der Wissenschaftler / die Wissenschaftlerin"},
+    {"es": "el artista / la artista", "de": "der Künstler / die Künstlerin"},
+    {"es": "el músico / la música", "de": "der Musiker / die Musikerin"},
+    {"es": "el actor / la actriz", "de": "der Schauspieler / die Schauspielerin"},
+    {"es": "el piloto / la pilota", "de": "der Pilot / die Pilotin"},
+    {"es": "el carpintero / la carpintera", "de": "der Tischler / die Tischlerin"},
+    {"es": "el dentista / la dentista", "de": "der Zahnarzt / die Zahnärztin"},
+    {"es": "el veterinario / la veterinaria", "de": "der Tierarzt / die Tierärztin"},
+    {"es": "la profesión", "de": "der Beruf"},
+    {"es": "el trabajo", "de": "die Arbeit"}
+  ]
+}

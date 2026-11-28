@@ -1,0 +1,32 @@
+{
+  "id": "schule",
+  "name": "Schule",
+  "words": [
+    {"es": "el profesor / la profesora", "de": "der Lehrer / die Lehrerin"},
+    {"es": "el cuaderno", "de": "das Heft"},
+    {"es": "el bolígrafo", "de": "der Kugelschreiber"},
+    {"es": "la pizarra", "de": "die Tafel"},
+    {"es": "el examen", "de": "die Prüfung"},
+    {"es": "los deberes", "de": "die Hausaufgaben"},
+    {"es": "el recreo", "de": "die Pause"},
+    {"es": "la mochila", "de": "der Rucksack"},
+    {"es": "el alumno / la alumna", "de": "der Schüler / die Schülerin"},
+    {"es": "el aula", "de": "das Klassenzimmer"},
+    {"es": "el libro de texto", "de": "das Lehrbuch"},
+    {"es": "el lápiz", "de": "der Bleistift"},
+    {"es": "la regla", "de": "das Lineal"},
+    {"es": "la goma de borrar", "de": "der Radiergummi"},
+    {"es": "el sacapuntas", "de": "der Spitzer"},
+    {"es": "el estuche", "de": "das Federmäppchen"},
+    {"es": "la tijera", "de": "die Schere"},
+    {"es": "la asignatura", "de": "das Schulfach"},
+    {"es": "el horario", "de": "der Stundenplan"},
+    {"es": "la nota", "de": "die Note"},
+    {"es": "aprobar", "de": "bestehen"},
+    {"es": "suspender", "de": "durchfallen"},
+    {"es": "aprender", "de": "lernen"},
+    {"es": "preguntar", "de": "fragen"},
+    {"es": "responder", "de": "antworten"},
+    {"es": "la biblioteca", "de": "die Bibliothek"}
+  ]
+}

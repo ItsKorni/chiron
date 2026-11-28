@@ -1,0 +1,30 @@
+{
+  "id": "farben",
+  "name": "Farben",
+  "words": [
+    {"es": "rojo / roja", "de": "rot"},
+    {"es": "azul", "de": "blau"},
+    {"es": "verde", "de": "grün"},
+    {"es": "amarillo / amarilla", "de": "gelb"},
+    {"es": "negro / negra", "de": "schwarz"},
+    {"es": "blanco / blanca", "de": "weiß"},
+    {"es": "gris", "de": "grau"},
+    {"es": "marrón", "de": "braun"},
+    {"es": "naranja", "de": "orange"},
+    {"es": "rosa", "de": "rosa"},
+    {"es": "morado / morada", "de": "lila / violett"},
+    {"es": "violeta", "de": "violett"},
+    {"es": "turquesa", "de": "türkis"},
+    {"es": "beige", "de": "beige"},
+    {"es": "dorado / dorada", "de": "golden"},
+    {"es": "plateado / plateada", "de": "silbern"},
+    {"es": "claro / clara", "de": "hell"},
+    {"es": "oscuro / oscura", "de": "dunkel"},
+    {"es": "azul claro", "de": "hellblau"},
+    {"es": "azul oscuro", "de": "dunkelblau"},
+    {"es": "verde claro", "de": "hellgrün"},
+    {"es": "verde oscuro", "de": "dunkelgrün"},
+    {"es": "el color", "de": "die Farbe"},
+    {"es": "multicolor", "de": "bunt / mehrfarbig"}
+  ]
+}

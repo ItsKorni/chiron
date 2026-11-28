@@ -1,0 +1,6 @@
+{
+  "packs": [
+    {"name": "Strandurlaub", "url": "strandurlaub.json", "count": 8},
+    {"name": "Schule", "url": "schule.json", "count": 8}
+  ]
+}
