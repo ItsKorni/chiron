@@ -1,0 +1,32 @@
+{
+  "id": "gespraechskitt",
+  "name": "Gesprächs-Kitt",
+  "words": [
+    {"es": "por cierto", "de": "übrigens"},
+    {"es": "en realidad", "de": "eigentlich / in Wirklichkeit"},
+    {"es": "depende", "de": "kommt drauf an"},
+    {"es": "¿en serio?", "de": "im Ernst?"},
+    {"es": "o sea", "de": "also / das heißt"},
+    {"es": "bueno", "de": "naja / also"},
+    {"es": "pues", "de": "nun / tja / also"},
+    {"es": "a ver", "de": "mal sehen"},
+    {"es": "es decir", "de": "das heißt / genauer gesagt"},
+    {"es": "por supuesto", "de": "natürlich / selbstverständlich"},
+    {"es": "claro", "de": "klar"},
+    {"es": "vale", "de": "okay / alles klar"},
+    {"es": "de todas formas", "de": "jedenfalls / sowieso"},
+    {"es": "al fin y al cabo", "de": "schließlich / letztendlich"},
+    {"es": "sin embargo", "de": "jedoch / allerdings"},
+    {"es": "además", "de": "außerdem"},
+    {"es": "por lo menos", "de": "zumindest"},
+    {"es": "menos mal", "de": "zum Glück"},
+    {"es": "ni idea", "de": "keine Ahnung"},
+    {"es": "da igual", "de": "egal / macht nichts"},
+    {"es": "por si acaso", "de": "für alle Fälle / sicherheitshalber"},
+    {"es": "de repente", "de": "plötzlich"},
+    {"es": "en fin", "de": "kurz gesagt / wie auch immer"},
+    {"es": "la verdad es que", "de": "ehrlich gesagt / die Wahrheit ist"},
+    {"es": "tienes razón", "de": "du hast recht"},
+    {"es": "no pasa nada", "de": "kein Problem / macht nichts"}
+  ]
+}
