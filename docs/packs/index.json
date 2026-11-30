@@ -1,10 +1,39 @@
 {
   "packs": [
-    {"name": "Adjektive 1", "url": "https://itskorni.github.io/chiron/packs/adjektive1.json", "count": 26},
-    {"name": "Berufe", "url": "https://itskorni.github.io/chiron/packs/berufe.json", "count": 26},
-    {"name": "Farben", "url": "https://itskorni.github.io/chiron/packs/farben.json", "count": 26},
-    {"name": "Schule", "url": "https://itskorni.github.io/chiron/packs/schule.json", "count": 26},
-    {"name": "Verben 1", "url": "https://itskorni.github.io/chiron/packs/verben1.json", "count": 26},
-    {"name": "Zeiten", "url": "https://itskorni.github.io/chiron/packs/zeiten.json", "count": 26}
+    {
+      "name": "Adjektive 1",
+      "url": "https://itskorni.github.io/chiron/packs/adjektive1.json",
+      "count": 35
+    },
+    {
+      "name": "Berufe",
+      "url": "https://itskorni.github.io/chiron/packs/berufe.json",
+      "count": 26
+    },
+    {
+      "name": "Farben",
+      "url": "https://itskorni.github.io/chiron/packs/farben.json",
+      "count": 24
+    },
+    {
+      "name": "Gesprächs-Kitt",
+      "url": "https://itskorni.github.io/chiron/packs/gespraechskitt.json",
+      "count": 26
+    },
+    {
+      "name": "Schule",
+      "url": "https://itskorni.github.io/chiron/packs/schule.json",
+      "count": 26
+    },
+    {
+      "name": "Verben 1",
+      "url": "https://itskorni.github.io/chiron/packs/verben1.json",
+      "count": 35
+    },
+    {
+      "name": "Zeiten",
+      "url": "https://itskorni.github.io/chiron/packs/zeiten.json",
+      "count": 34
+    }
   ]
 }
