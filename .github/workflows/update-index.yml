@@ -1,0 +1,38 @@
+name: Update Packs Index
+
+on:
+  push:
+    paths:
+      - "docs/packs/*.json"
+      - "!docs/packs/index.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-index:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run build_index.py
+        run: python scripts/build_index.py
+
+      - name: Commit and push index.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/packs/index.json
+          if git diff --staged --quiet; then
+            echo "No changes to docs/packs/index.json"
+          else
+            git commit -m "chore: update docs/packs/index.json [skip ci]"
+            git push
+          fi
